@@ -556,15 +556,13 @@
 <polygon points="539.38,207.05 550.66,211.15 539.38,215.26 528.11,211.15" fill="#30a14e"/>
 <polygon points="528.11,229.15 528.11,211.15 539.38,215.26 539.38,233.26" fill="#2a8d44"/>
 <polygon points="539.38,233.26 539.38,215.26 550.66,211.15 550.66,229.15" fill="#237739"/>
+<polygon points="631.47,229.84 642.75,233.94 631.47,238.05 620.20,233.94" fill="#ebedf0"/>
 <polygon points="473.61,211.84 484.88,215.94 473.61,220.05 462.33,215.94" fill="#9be9a8"/>
 <polygon points="462.33,233.94 462.33,215.94 473.61,220.05 473.61,238.05" fill="#88cd93"/>
 <polygon points="473.61,238.05 473.61,220.05 484.88,215.94 484.88,233.94" fill="#72ac7c"/>
 <polygon points="578.85,221.84 590.13,225.94 578.85,230.05 567.57,225.94" fill="#9be9a8"/>
 <polygon points="567.57,233.94 567.57,225.94 578.85,230.05 578.85,238.05" fill="#88cd93"/>
 <polygon points="578.85,238.05 578.85,230.05 590.13,225.94 590.13,233.94" fill="#72ac7c"/>
-<polygon points="631.47,211.84 642.75,215.94 631.47,220.05 620.20,215.94" fill="#9be9a8"/>
-<polygon points="620.20,233.94 620.20,215.94 631.47,220.05 631.47,238.05" fill="#88cd93"/>
-<polygon points="631.47,238.05 631.47,220.05 642.75,215.94 642.75,233.94" fill="#72ac7c"/>
 <polygon points="526.23,211.84 537.50,215.94 526.23,220.05 514.95,215.94" fill="#40c463"/>
 <polygon points="514.95,233.94 514.95,215.94 526.23,220.05 526.23,238.05" fill="#38ac57"/>
 <polygon points="526.23,238.05 526.23,220.05 537.50,215.94 537.50,233.94" fill="#2f9149"/>
@@ -626,6 +624,7 @@
 <polygon points="644.63,226.20 655.91,230.31 644.63,234.41 633.35,230.31" fill="#30a14e"/>
 <polygon points="633.35,248.31 633.35,230.31 644.63,234.41 644.63,252.41" fill="#2a8d44"/>
 <polygon points="644.63,252.41 644.63,234.41 655.91,230.31 655.91,248.31" fill="#237739"/>
+<polygon points="578.85,248.99 590.13,253.09 578.85,257.20 567.57,253.09" fill="#ebedf0"/>
 <polygon points="657.78,248.99 669.06,253.09 657.78,257.20 646.51,253.09" fill="#ebedf0"/>
 <polygon points="552.54,230.99 563.82,235.09 552.54,239.20 541.26,235.09" fill="#9be9a8"/>
 <polygon points="541.26,253.09 541.26,235.09 552.54,239.20 552.54,257.20" fill="#88cd93"/>
@@ -636,9 +635,6 @@
 <polygon points="684.10,230.99 695.37,235.09 684.10,239.20 672.82,235.09" fill="#9be9a8"/>
 <polygon points="672.82,253.09 672.82,235.09 684.10,239.20 684.10,257.20" fill="#88cd93"/>
 <polygon points="684.10,257.20 684.10,239.20 695.37,235.09 695.37,253.09" fill="#72ac7c"/>
-<polygon points="578.85,230.99 590.13,235.09 578.85,239.20 567.57,235.09" fill="#40c463"/>
-<polygon points="567.57,253.09 567.57,235.09 578.85,239.20 578.85,257.20" fill="#38ac57"/>
-<polygon points="578.85,257.20 578.85,239.20 590.13,235.09 590.13,253.09" fill="#2f9149"/>
 <polygon points="526.23,230.99 537.50,235.09 526.23,239.20 514.95,235.09" fill="#30a14e"/>
 <polygon points="514.95,253.09 514.95,235.09 526.23,239.20 526.23,257.20" fill="#2a8d44"/>
 <polygon points="526.23,257.20 526.23,239.20 537.50,235.09 537.50,253.09" fill="#237739"/>
@@ -649,9 +645,9 @@
 <polygon points="539.38,242.78 550.66,246.88 539.38,250.99 528.11,246.88" fill="#9be9a8"/>
 <polygon points="528.11,257.88 528.11,246.88 539.38,250.99 539.38,261.99" fill="#88cd93"/>
 <polygon points="539.38,261.99 539.38,250.99 550.66,246.88 550.66,257.88" fill="#72ac7c"/>
-<polygon points="565.69,239.78 576.97,243.88 565.69,247.99 554.42,243.88" fill="#9be9a8"/>
-<polygon points="554.42,257.88 554.42,243.88 565.69,247.99 565.69,261.99" fill="#88cd93"/>
-<polygon points="565.69,261.99 565.69,247.99 576.97,243.88 576.97,257.88" fill="#72ac7c"/>
+<polygon points="565.69,245.78 576.97,249.88 565.69,253.99 554.42,249.88" fill="#9be9a8"/>
+<polygon points="554.42,257.88 554.42,249.88 565.69,253.99 565.69,261.99" fill="#88cd93"/>
+<polygon points="565.69,261.99 565.69,253.99 576.97,249.88 576.97,257.88" fill="#72ac7c"/>
 <polygon points="618.32,239.78 629.59,243.88 618.32,247.99 607.04,243.88" fill="#9be9a8"/>
 <polygon points="607.04,257.88 607.04,243.88 618.32,247.99 618.32,261.99" fill="#88cd93"/>
 <polygon points="618.32,261.99 618.32,247.99 629.59,243.88 629.59,257.88" fill="#72ac7c"/>
@@ -695,9 +691,12 @@
 <polygon points="618.32,254.93 629.59,259.04 618.32,263.14 607.04,259.04" fill="#9be9a8"/>
 <polygon points="607.04,277.04 607.04,259.04 618.32,263.14 618.32,281.14" fill="#88cd93"/>
 <polygon points="618.32,281.14 618.32,263.14 629.59,259.04 629.59,277.04" fill="#72ac7c"/>
-<text x="697.25" y="14.00" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="34" font-weight="700" fill="#216e39">3,712</text>
+<polygon points="605.16,259.72 616.44,263.82 605.16,267.93 593.89,263.82" fill="#9be9a8"/>
+<polygon points="593.89,281.82 593.89,263.82 605.16,267.93 605.16,285.93" fill="#88cd93"/>
+<polygon points="605.16,285.93 605.16,267.93 616.44,263.82 616.44,281.82" fill="#72ac7c"/>
+<text x="697.25" y="14.00" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="34" font-weight="700" fill="#216e39">3,673</text>
 <text x="697.25" y="26.00" text-anchor="end" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="10" fill="#59636e" letter-spacing="0.8">TOTAL CONTRIBUTIONS</text>
-<rect x="-92.09" y="193.54" width="12" height="45.76" rx="1" fill="#40c463"/>
+<rect x="-92.09" y="195.11" width="12" height="44.19" rx="1" fill="#40c463"/>
 <text x="-86.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#59636e">S</text>
 <rect x="-76.09" y="189.42" width="12" height="49.88" rx="1" fill="#40c463"/>
 <text x="-70.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#59636e">M</text>
@@ -705,11 +704,11 @@
 <text x="-54.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#59636e">T</text>
 <rect x="-44.09" y="185.30" width="12" height="54.00" rx="1" fill="#216e39"/>
 <text x="-38.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#59636e">W</text>
-<rect x="-28.09" y="200.58" width="12" height="38.72" rx="1" fill="#40c463"/>
+<rect x="-28.09" y="203.20" width="12" height="36.10" rx="1" fill="#40c463"/>
 <text x="-22.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#59636e">T</text>
-<rect x="-12.09" y="215.33" width="12" height="23.97" rx="1" fill="#40c463"/>
+<rect x="-12.09" y="215.18" width="12" height="24.12" rx="1" fill="#40c463"/>
 <text x="-6.09" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#59636e">F</text>
-<rect x="3.91" y="209.04" width="12" height="30.26" rx="1" fill="#40c463"/>
+<rect x="3.91" y="207.92" width="12" height="31.38" rx="1" fill="#40c463"/>
 <text x="9.91" y="257.30" text-anchor="middle" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="11" fill="#59636e">S</text>
 <text x="-92.09" y="277.30" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="12" fill="#59636e" letter-spacing="0.3">Most active days</text>
 <text x="-92.09" y="293.30" font-family='-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif' font-size="9" fill="#59636e">Data pulled daily from GitHub.</text>
